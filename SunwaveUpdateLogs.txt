@@ -18954,3 +18954,88 @@ Sand-Free Beach Mat
 Stock: 193
 Price: 146.99
 
+==================================================
+Budapest: 2026-12-26 12:31:17 GMT+01:00
+New York: 2026-12-26 06:31:17 GMT-05:00
+==================================================
+
+Classic Beach Umbrella
+Stock: 0
+Price: 130.99
+
+Compact Beach Umbrella
+Stock: 48
+Price: 87.99
+
+Windproof Beach Umbrella
+Stock: 63
+Price: 137.99
+
+Pop-Up Beach Shelter
+Stock: 18
+Price: 135.99
+
+Beach Umbrella Base
+Stock: 200
+Price: 348.99
+
+Inflatable Beach Mattress
+Stock: 118
+Price: 55.99
+
+Folding Beach Lounger
+Stock: 44
+Price: 127.99
+
+Inflatable Beach Pillow
+Stock: 288
+Price: 245.99
+
+Reclining Beach Chair
+Stock: 0
+Price: 134.99
+
+Floating Lounge
+Stock: 144
+Price: 388.99
+
+Classic Beach Ball
+Stock: 240
+Price: 76.99
+
+Beach Paddle Set
+Stock: 93
+Price: 94.99
+
+Flying Disc
+Stock: 100
+Price: 65.99
+
+Water Volleyball Set
+Stock: 240
+Price: 133.99
+
+Beach Ring Toss
+Stock: 40
+Price: 39.99
+
+Large Beach Tote
+Stock: 28
+Price: 79.99
+
+Insulated Cooler Bag
+Stock: 86
+Price: 148.99
+
+Microfiber Beach Towel
+Stock: 117
+Price: 117.99
+
+Waterproof Phone Pouch
+Stock: 199
+Price: 54.99
+
+Sand-Free Beach Mat
+Stock: 183
+Price: 136.99
+
